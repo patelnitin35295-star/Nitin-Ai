@@ -1,2 +1,0 @@
-# Nitin-Ai
-Nitin Ai
